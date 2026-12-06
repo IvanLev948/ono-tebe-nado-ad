@@ -88,6 +88,7 @@ h3 {
     justify-content: space-between;
     gap: 20px;
     font-size: 100px;
+    letter-spacing: 30%;
 }
 
 .cover__title>span:nth-child(2) {
